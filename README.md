@@ -1,3 +1,5 @@
+> RawThoughts Enterprises keeps this copy of [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) on `gho` to study offline experiments to improve agent skills. A product would need its own review before using this code.
+
 # SkillOpt: Executive Strategy for Self-Evolving Agent Skills
 
 *Train agent skills like you train neural networks — with epochs, (mini-)batchsize, learning rates, and validation gates — but without touching model weights.*
